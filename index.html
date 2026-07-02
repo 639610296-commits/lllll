@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>阮门导航</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 顶部 -->
+<header class="header">
+
+<div class="logo">
+<img src="logo.png" alt="Logo">
+<div>
+<h2>阮门导航</h2>
+<p>RUANMEN NAV</p>
+</div>
+</div>
+
+<div class="menu">☰</div>
+
+</header>
+
+<!-- Banner -->
+<div class="banner">
+
+<div class="slides">
+
+<div class="slide active">
+<img src="banner1.jpg" alt="">
+</div>
+
+<div class="slide">
+<img src="banner2.jpg" alt="">
+</div>
+
+<div class="slide">
+<img src="banner3.jpg" alt="">
+</div>
+
+</div>
+
+</div>
+
+<!-- 公告 -->
+<div class="notice">
+
+<div class="horn">📢</div>
+
+<div class="marquee">
+
+<marquee behavior="scroll" scrollamount="5">
+
+以下均可返现｜充值800返388🧧｜充值1000返588🧧｜联系返现员：旺旺550179898
+
+</marquee>
+
+</div>
+
+</div>
+
+<!-- 快捷入口 -->
+<div class="quick">
+
+<div class="item">
+<div class="icon">🏠</div>
+<p>官方直营</p>
+</div>
+
+<div class="item">
+<div class="icon">🔥</div>
+<p>热门推荐</p>
+</div>
+
+<div class="item">
+<div class="icon">🎁</div>
+<p>优惠活动</p>
+</div>
+
+<div class="item">
+<div class="icon">💬</div>
+<p>联系客服</p>
+</div>
+
+</div>
+
+<!-- 标题 -->
+<div class="title">
+推荐稳台
+</div>
+
+<!-- 平台列表 -->
+<div class="cards">
+
+<a href="https://20mhy.top" class="card">
+<img src="https://i.ibb.co/60fZLsJg/IMG-9438.jpg">
+<div>
+<h3>壹号娱乐</h3>
+<span>20mhy.top</span>
+</div>
+</a>
+
+<a href="https://seh28.top" class="card">
+<img src="https://i.ibb.co/6RVFN3Ss/IMG-9348.jpg">
+<div>
+<h3>胜天国际</h3>
+<span>seh28.top</span>
+</div>
+</a>
+
+<a href="https://gh44j.top" class="card">
+<img src="https://i.ibb.co/fz29vPf5/IMG-9393.jpg">
+<div>
+<h3>聚鑫汇</h3>
+<span>gh44j.top</span>
+</div>
+</a>
+<a href="https://zp69z.top" class="card">
+<img src="https://i.ibb.co/hJhKCnNw/IMG-9482.jpg">
+<div>
+<h3>征途国际</h3>
+<span>zp69z.top</span>
+</div>
+</a>
+
+<a href="https://21huw.top" class="card">
+<img src="https://i.ibb.co/CpwJn0Ly/IMG-9485.jpg">
+<div>
+<h3>汇赢国际</h3>
+<span>21huw.top</span>
+</div>
+</a>
+
+<a href="https://e69tv.top" class="card">
+<img src="https://i.ibb.co/wNdp2Dpx/IMG-9484.jpg">
+<div>
+<h3>龙腾国际</h3>
+<span>e69tv.top</span>
+</div>
+</a>
+
+<a href="https://hl20q.top" class="card">
+<img src="https://i.ibb.co/B5R9SkDG/IMG-9483.jpg">
+<div>
+<h3>领航国际</h3>
+<span>hl20q.top</span>
+</div>
+</a>
+
+</div>
+
+<!-- PG模拟器 -->
+<div class="pg">
+
+<h3>PG 模拟器</h3>
+
+<a href="https://321.ad" target="_blank">立即进入</a>
+
+</div>
+
+<!-- 底部 -->
+<footer>
+
+<p>© 2026 阮门导航</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Microsoft YaHei",sans-serif;
+}
+
+body{
+    background:linear-gradient(180deg,#eef7ff,#f8fbff,#ffffff);
+    color:#333;
+}
+
+/* 顶部 */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px;
+    background:rgba(255,255,255,.88);
+    backdrop-filter:blur(15px);
+    position:sticky;
+    top:0;
+    z-index:999;
+    box-shadow:0 3px 12px rgba(0,120,255,.08);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo img{
+    width:48px;
+    height:48px;
+    border-radius:12px;
+}
+
+.logo h2{
+    font-size:22px;
+    color:#1677ff;
+}
+
+.logo p{
+    color:#999;
+    font-size:12px;
+}
+
+.menu{
+    font-size:28px;
+    color:#1677ff;
+}
+
+/* Banner */
+.banner{
+    margin:15px;
+    overflow:hidden;
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.banner img{
+    width:100%;
+    display:block;
+}
+
+.slide{
+    display:none;
+}
+
+.slide.active{
+    display:block;
+}
+
+/* 公告 */
+.notice{
+    margin:15px;
+    padding:12px;
+    display:flex;
+    align-items:center;
+    background:#1677ff;
+    color:#fff;
+    border-radius:15px;
+    box-shadow:0 8px 18px rgba(22,119,255,.25);
+}
+
+.horn{
+    font-size:22px;
+    margin-right:10px;
+}
+
+.marquee{
+    flex:1;
+    overflow:hidden;
+}
+
+/* 快捷 */
+.quick{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+    padding:15px;
+}
+
+.item{
+    background:#fff;
+    border-radius:18px;
+    text-align:center;
+    padding:15px 5px;
+    box-shadow:0 5px 15px rgba(0,0,0,.06);
+    transition:.25s;
+}
+
+.item:active{
+    transform:scale(.96);
+}
+
+.icon{
+    width:54px;
+    height:54px;
+    margin:auto;
+    border-radius:50%;
+    background:linear-gradient(135deg,#4ea7ff,#1677ff);
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:24px;
+}
+
+.item p{
+    margin-top:8px;
+    font-size:14px;
+}
+
+/* 标题 */
+.title{
+    font-size:22px;
+    font-weight:bold;
+    color:#1677ff;
+    padding:0 15px;
+    margin-bottom:10px;
+}
+
+/* 卡片 */
+.cards{
+    padding:15px;
+}
+
+.card{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    text-decoration:none;
+    color:#333;
+    background:rgba(255,255,255,.92);
+    border-radius:18px;
+    padding:14px;
+    margin-bottom:14px;
+    backdrop-filter:blur(15px);
+    box-shadow:0 8px 18px rgba(0,0,0,.06);
+    transition:.25s;
+}
+
+.card:hover{
+    transform:translateY(-3px);
+}
+
+.card img{
+    width:58px;
+    height:58px;
+    border-radius:14px;
+    object-fit:cover;
+}
+
+.card h3{
+    font-size:18px;
+    margin-bottom:5px;
+}
+
+.card span{
+    color:#888;
+    font-size:14px;
+}
+
+/* PG */
+.pg{
+    margin:20px 15px;
+    background:#fff;
+    border-radius:18px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 8px 18px rgba(0,0,0,.06);
+}
+
+.pg a{
+    display:inline-block;
+    margin-top:12px;
+    padding:10px 24px;
+    background:#1677ff;
+    color:#fff;
+    border-radius:999px;
+    text-decoration:none;
+}
+
+/* 底部 */
+footer{
+    text-align:center;
+    color:#999;
+    padding:25px;
+}
